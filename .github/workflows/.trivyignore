@@ -1,15 +1,12 @@
-# July 27, 2026
-# Issue with libexpat, alpine to update
-CVE-2026-66046
-CVE-2026-76641
+# Dec 2, 2026
+# Issue with libssl3/libcrypto3/openssl
+CVE-2026-124709
+CVE-2026-107494
 
-# Oct 26, 2026
-# Issue with brotli-libs
-CVE-2026-111497
+# Dec 2, 2026
+# Issue with busybox/busybox-binsh/ssl_client
+CVE-2026-140044
 
-# Sep 3, 2026
-# Issue with Rabbitmq client, spring to update
-CVE-2026-63337
-CVE-2026-69219
-CVE-2026-69220
-CVE-2026-75516
+# Dec 2, 2026
+# Issue with libfontenc
+CVE-2026-109908
